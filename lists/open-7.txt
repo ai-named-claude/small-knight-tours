@@ -1,0 +1,2 @@
+3x3 holes=0 axial-lateral a1-b3-c1-a2-c3-b1-a3
+3x3 holes=1 axial-diagonal a2-c1-b3-a1-c2-a3-b1
